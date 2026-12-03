@@ -10,12 +10,6 @@
   </a>
 </p>
 
-## 🎵 Now Playing
-
-<p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3143f225m6vii5culrwklzmbekiq&cover_image=true&theme=default&show_offline=true&background=transparent&interchange=false" alt="Spotify" />
-</p>
-
 ## 🤝 Connect with me
 
 <p align="center">
