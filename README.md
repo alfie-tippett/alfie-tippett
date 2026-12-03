@@ -47,14 +47,4 @@
   <img src="https://streak-stats.demolab.com?user=alfie-tippett&theme=tokyonight&hide_border=true&border_radius=15" alt="Streak Stats" />
 </p>
 
-
-
-## 📈 Activity Graph
-
-<p align="center">
-  <a href="https://github.com/alfie-tippett">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=alfie-tippett&custom_title=Activity%20Graph&bg_color=0d1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph">
-  </a>
-</p>
-
 ---
