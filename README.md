@@ -27,11 +27,13 @@
 </p>
 
 ## 🚀 Tech Stack
-<p>![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/-HTML-6E40C9?style=for-the-badge&logo=html&logoColor=white) ![bash](https://img.shields.io/badge/-bash-6E40C9?style=for-the-badge&logo=bash&logoColor=white)</p>
+<p> <img src="https://imgs.search.brave.com/omPwIknEWmqzT-V8gUg5EgVzw5BOHJGig6iZXYyEuYM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjEv/MTAvUHl0aG9uLUVt/YmxlbS03MDB4Mzk0/LnBuZw" alt="Python" width="175" height="130" padding="10">
+<img src="https://imgs.search.brave.com/pWN02PWO_8CmcoR2e-hXJFO8zI_D8PLcT6OKTEIrAAY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iLzYvNjEvSFRN/TDVfbG9nb19hbmRf/d29yZG1hcmsuc3Zn/LzI1MHB4LUhUTUw1/X2xvZ29fYW5kX3dv/cmRtYXJrLnN2Zy5w/bmc_dXRtX3NvdXJj/ZT1lbi53aWtpcGVk/aWEub3JnJnV0bV9j/YW1wYWlnbj1wYXJz/ZXImdXRtX2NvbnRl/bnQ9dGh1bWJuYWls" alt="HTML" width="175" height="130"> 
+<img src="https://imgs.search.brave.com/rvTcm-zAnFbaaLaA21og62eZHxdRq0fqOj-4p9xwiyI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c3ZncmVwby5jb20v/c2hvdy8zNTM0NzUv/YmFzaC5zdmc" alt="Bash" width="175" height="130"> 
 
 **Tools:**
 
-<p>![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-6E40C9?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-6E40C9?style=for-the-badge&logo=linux&logoColor=white)</p>
+<img src="https://imgs.search.brave.com/gzhl4X371kwrK3s3OGWWdx-QGkL8BVWXoVQsm6PTuSQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/d29ybGR2ZWN0b3Js/b2dvLmNvbS9sb2dv/cy9naXQuc3Zn" alt="Git" width="225" height="130"> <img src="https://imgs.search.brave.com/X0TZB1VwgTIwI2SrWuwSA3q3qJcWDWPoKtJfOzt3N6Q/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9sb2dv/bG9vay5uZXQvd3At/Y29udGVudC91cGxv/YWRzLzIwMjMvMTAv/RG9ja2VyLUxvZ28u/cG5n" alt="Docker" width="175" height="130"> <img src="https://imgs.search.brave.com/EzPEr9Pb_S8MwhbWCz09sf1UC1zH3L1K95B9jEzBzmg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9sb2dv/LW1hcnF1ZS5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMjAv/MDkvTGludXgtTG9n/by5wbmc" alt="Linux" width="175" height="130"> <img src="https://imgs.search.brave.com/8CAsZW4OJpOe8Q9Gyoi6i_N3MhGq13B8YLrJODlZwFE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/bWV0ZW9icmlkZ2Uu/Y29tL3dpa2kvaW1h/Z2VzL3RodW1iL2Ev/YWYvUHJveG1veC1s/b2dvLnBuZy82MzBw/eC1Qcm94bW94LWxv/Z28ucG5nPzIwMjQx/MjA0MTMyNDQ0" alt="Proxmox" width="175" height="130">
 
 ## 💡 Top Languages
 
@@ -45,11 +47,7 @@
   <img src="https://streak-stats.demolab.com?user=alfie-tippett&theme=tokyonight&hide_border=true&border_radius=15" alt="Streak Stats" />
 </p>
 
-## 🏆 Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alfie-tippett&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="Trophies" />
-</p>
 
 ## 📈 Activity Graph
 
@@ -59,10 +57,4 @@
   </a>
 </p>
 
-## 🧪 Projects
-
-<p align="center"><img src="https://github-readmeapp.vercel.app/api/pin/?username=alfie-tippett&repo=skills-introduction-to-git&theme=tokyonight&hide_border=true" alt="skills-introduction-to-git" /> <img src="https://github-readmeapp.vercel.app/api/pin/?username=alfie-tippett&repo=bake_bud&theme=tokyonight&hide_border=true" alt="bake_bud" /> <img src="https://github-readmeapp.vercel.app/api/pin/?username=alfie-tippett&repo=inventory-manager&theme=tokyonight&hide_border=true" alt="inventory-manager" /></p>
-
 ---
-
-<p align="center">⭐ From <a href="https://github.com/alfie-tippett">alfie-tippett</a> with love</p>
