@@ -1,6 +1,6 @@
 # Hi there, I'm Alfie Tippett 👋
 
-### Aspiring Quant Developer | Student Software Engineer
+### Aspiring Quant Developer | Student Software Engineer | Currently focusing on Python and SQL
 
 ## ⌨️ About Me
 
